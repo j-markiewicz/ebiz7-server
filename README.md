@@ -1,0 +1,10 @@
+# [Ebiznes Zadanie 7](https://github.com/j-markiewicz/ebiznes)
+
+[![Bugs](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=bugs)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=code_smells)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Duplicated Lines (%)](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=duplicated_lines_density)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
+[![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=j-markiewicz_ebiz7-server&metric=vulnerabilities)](https://sonarcloud.io/summary/new_code?id=j-markiewicz_ebiz7-server)
